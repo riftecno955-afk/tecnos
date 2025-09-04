@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "سماعات بلوتوث",
+    "price": 25,
+    "image": "https://via.placeholder.com/300x200",
+    "affiliateUrl": "https://www.amazon.com/dp/example?tag=YOUR_ID"
+  },
+  {
+    "id": 2,
+    "name": "ساعة ذكية",
+    "price": 40,
+    "image": "https://via.placeholder.com/300x200",
+    "affiliateUrl": "https://www.aliexpress.com/item/example.html?aff=YOUR_ID"
+  }
+]
